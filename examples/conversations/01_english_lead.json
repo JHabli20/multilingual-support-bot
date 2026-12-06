@@ -1,0 +1,11 @@
+{
+  "title": "English: pricing questions, then a hot lead",
+  "phone": "+1 555 0100 101",
+  "messages": [
+    {"id": "en-1", "text": "Hi"},
+    {"id": "en-2", "text": "How much does it cost?"},
+    {"id": "en-3", "text": "Can we pay by bank transfer?"},
+    {"id": "en-4", "text": "We run an agency with 60 creators across 4 markets and we are ready to pay. Please send the invoice."},
+    {"id": "en-5", "text": "Thanks"}
+  ]
+}

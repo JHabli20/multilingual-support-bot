@@ -1,0 +1,9 @@
+{
+  "title": "Spanish: an unverified feature and a status question go to a human",
+  "phone": "+1 555 0100 103",
+  "messages": [
+    {"id": "es-1", "text": "Hola, ¿tienen informes de TikTok?"},
+    {"id": "es-2", "text": "¿Cuál es el estado de mi factura?"},
+    {"id": "es-3", "text": "¿En qué idiomas funciona el asistente?"}
+  ]
+}

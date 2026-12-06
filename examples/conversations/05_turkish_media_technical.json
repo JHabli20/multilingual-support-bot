@@ -1,0 +1,10 @@
+{
+  "title": "Turkish: media only, a pricing question, a technical question",
+  "phone": "+1 555 0100 105",
+  "messages": [
+    {"id": "tr-1", "media": true},
+    {"id": "tr-2", "text": "Fiyatlar nedir?"},
+    {"id": "tr-3", "text": "API hatası alıyoruz, çalışmıyor."},
+    {"id": "tr-4", "text": "Mobil uygulama var mı?"}
+  ]
+}

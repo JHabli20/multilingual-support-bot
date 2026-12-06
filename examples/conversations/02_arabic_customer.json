@@ -1,0 +1,10 @@
+{
+  "title": "Arabic: the reply comes back in Arabic",
+  "phone": "+1 555 0100 102",
+  "messages": [
+    {"id": "ar-1", "text": "مرحبا"},
+    {"id": "ar-2", "text": "هل تدعمون الجدولة والتقارير؟"},
+    {"id": "ar-3", "text": "كم سعر الخطة؟"},
+    {"id": "ar-4", "text": "شكرا"}
+  ]
+}

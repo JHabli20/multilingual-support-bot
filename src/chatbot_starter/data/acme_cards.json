@@ -1,0 +1,176 @@
+{
+  "company": "Acme Streaming Agency Tools",
+  "note": "Fictional product used only for this demo.",
+  "cards": [
+    {
+      "id": "pricing",
+      "keywords": {
+        "en": ["price", "prices", "pricing", "cost", "plans", "plan", "quote", "how much", "free trial", "trial", "starter", "team", "agency"],
+        "ar": ["سعر", "اسعار", "تكلفة", "كم", "خطط", "خطة", "عرض سعر", "تجربة مجانية", "مجانية"],
+        "es": ["precio", "precios", "costo", "coste", "planes", "plan", "cotizacion", "cuanto cuesta", "prueba gratis", "prueba gratuita"],
+        "fr": ["prix", "tarif", "tarifs", "cout", "offres", "offre", "devis", "combien", "essai gratuit", "essai"],
+        "tr": ["fiyat", "fiyatlar", "ucret", "maliyet", "planlar", "plan", "teklif", "ne kadar", "ucretsiz deneme", "deneme"]
+      },
+      "text": {
+        "en": "Acme Streaming Agency Tools has three plans: Starter, Team and Agency. Every plan starts with a free trial. Current prices are on the pricing page, and a teammate can send a quote for larger rosters.",
+        "ar": "تقدم Acme Streaming Agency Tools ثلاث خطط: المبتدئ والفريق والوكالة. تبدأ كل خطة بتجربة مجانية. الأسعار الحالية في صفحة الأسعار، ويمكن لأحد زملائنا إرسال عرض سعر للقوائم الأكبر.",
+        "es": "Acme Streaming Agency Tools tiene tres planes: Starter, Team y Agency. Todos los planes empiezan con una prueba gratuita. Los precios actuales están en la página de precios y una persona del equipo puede enviar una cotización para equipos más grandes.",
+        "fr": "Acme Streaming Agency Tools propose trois offres : Starter, Team et Agency. Chaque offre commence par un essai gratuit. Les tarifs actuels sont sur la page des tarifs, et un collègue peut envoyer un devis pour les grandes équipes.",
+        "tr": "Acme Streaming Agency Tools'un üç planı var: Starter, Team ve Agency. Her plan ücretsiz bir denemeyle başlar. Güncel fiyatlar fiyat sayfasındadır ve ekip arkadaşımız büyük kadrolar için teklif gönderebilir."
+      }
+    },
+    {
+      "id": "seats",
+      "keywords": {
+        "en": ["seats", "seat", "creators", "creator", "accounts", "roster", "add more", "extra", "limit", "capacity"],
+        "ar": ["مقاعد", "مقعد", "منشئين", "منشئ", "حسابات", "قائمة", "اضافة", "حد"],
+        "es": ["asientos", "asiento", "creadores", "creador", "cuentas", "lista", "agregar", "anadir", "limite", "capacidad"],
+        "fr": ["places", "place", "createurs", "createur", "comptes", "liste", "ajouter", "limite", "capacite"],
+        "tr": ["koltuk", "koltuklar", "yayinci", "yayincilar", "icerik ureticisi", "hesaplar", "kadro", "eklemek", "ekleyebilir", "sinir"]
+      },
+      "text": {
+        "en": "Each plan includes a set number of creator seats. You can add more seats at any time from the billing page.",
+        "ar": "تتضمن كل خطة عددا محددا من مقاعد المنشئين. يمكنك إضافة المزيد من المقاعد في أي وقت من صفحة الفواتير.",
+        "es": "Cada plan incluye un número fijo de asientos para creadores. Puedes añadir más asientos en cualquier momento desde la página de facturación.",
+        "fr": "Chaque offre inclut un nombre défini de places de créateur. Vous pouvez ajouter des places à tout moment depuis la page de facturation.",
+        "tr": "Her plan belirli sayıda yayıncı koltuğu içerir. Faturalama sayfasından istediğiniz zaman daha fazla koltuk ekleyebilirsiniz."
+      }
+    },
+    {
+      "id": "scheduling",
+      "keywords": {
+        "en": ["schedule", "scheduling", "calendar", "reminders", "reminder", "recurring", "shows", "show", "live", "streams", "stream", "weekly"],
+        "ar": ["جدولة", "جدول", "تقويم", "تذكير", "تذكيرات", "متكرر", "بث", "عروض", "مباشر", "اسبوعي"],
+        "es": ["programar", "programacion", "calendario", "recordatorios", "recordatorio", "recurrente", "shows", "directo", "transmision", "semanal"],
+        "fr": ["planifier", "planification", "calendrier", "rappels", "rappel", "recurrent", "emissions", "direct", "diffusion", "hebdomadaire"],
+        "tr": ["zamanlama", "zamanlamak", "takvim", "hatirlatma", "hatirlatmalar", "tekrar", "yayin", "canli", "haftalik"]
+      },
+      "text": {
+        "en": "Plan live shows on a shared calendar. Hosts get reminders before each show, and recurring shows can be set to repeat weekly.",
+        "ar": "خطط للعروض المباشرة على تقويم مشترك. يتلقى المضيفون تذكيرات قبل كل عرض، ويمكن ضبط العروض المتكررة لتتكرر أسبوعيا.",
+        "es": "Planifica los shows en directo en un calendario compartido. Los presentadores reciben recordatorios antes de cada show y los shows recurrentes pueden repetirse cada semana.",
+        "fr": "Planifiez les émissions en direct dans un calendrier partagé. Les animateurs reçoivent des rappels avant chaque émission, et les émissions récurrentes peuvent se répéter chaque semaine.",
+        "tr": "Canlı yayınları ortak bir takvimde planlayın. Sunucular her yayından önce hatırlatma alır ve tekrarlayan yayınlar her hafta tekrar edecek şekilde ayarlanabilir."
+      }
+    },
+    {
+      "id": "reports",
+      "keywords": {
+        "en": ["reports", "report", "analytics", "export", "csv", "pdf", "performance", "weekly report", "statistics"],
+        "ar": ["تقارير", "تقرير", "تحليلات", "تصدير", "اداء", "احصائيات"],
+        "es": ["informes", "informe", "reportes", "reporte", "analitica", "exportar", "csv", "pdf", "rendimiento", "estadisticas"],
+        "fr": ["rapports", "rapport", "analyses", "exporter", "export", "csv", "pdf", "performance", "statistiques"],
+        "tr": ["raporlar", "rapor", "analiz", "disa aktar", "csv", "pdf", "performans", "istatistik"]
+      },
+      "text": {
+        "en": "Weekly performance reports are generated for each creator and can be exported as CSV or PDF.",
+        "ar": "يتم إنشاء تقارير أداء أسبوعية لكل منشئ ويمكن تصديرها بصيغة CSV أو PDF.",
+        "es": "Se generan informes semanales de rendimiento para cada creador y se pueden exportar en CSV o PDF.",
+        "fr": "Des rapports de performance hebdomadaires sont générés pour chaque créateur et peuvent être exportés en CSV ou en PDF.",
+        "tr": "Her yayıncı için haftalık performans raporları oluşturulur ve CSV veya PDF olarak dışa aktarılabilir."
+      }
+    },
+    {
+      "id": "languages",
+      "keywords": {
+        "en": ["language", "languages", "arabic", "english", "spanish", "french", "turkish", "translate", "translation", "multilingual"],
+        "ar": ["لغة", "لغات", "عربي", "العربية", "انجليزي", "اسباني", "فرنسي", "تركي", "ترجمة"],
+        "es": ["idioma", "idiomas", "arabe", "ingles", "espanol", "frances", "turco", "traducir", "traduccion"],
+        "fr": ["langue", "langues", "arabe", "anglais", "espagnol", "francais", "turc", "traduire", "traduction"],
+        "tr": ["dil", "diller", "arapca", "ingilizce", "ispanyolca", "fransizca", "turkce", "ceviri"]
+      },
+      "text": {
+        "en": "The dashboard and this assistant work in English, Arabic, Spanish, French and Turkish.",
+        "ar": "تعمل لوحة التحكم وهذا المساعد باللغات الإنجليزية والعربية والإسبانية والفرنسية والتركية.",
+        "es": "El panel y este asistente funcionan en inglés, árabe, español, francés y turco.",
+        "fr": "Le tableau de bord et cet assistant fonctionnent en anglais, arabe, espagnol, français et turc.",
+        "tr": "Kontrol paneli ve bu asistan İngilizce, Arapça, İspanyolca, Fransızca ve Türkçe çalışır."
+      }
+    },
+    {
+      "id": "payments",
+      "keywords": {
+        "en": ["payment", "payments", "pay", "card", "bank transfer", "transfer", "invoice", "invoices", "billing", "receipt"],
+        "ar": ["دفع", "الدفع", "بطاقة", "تحويل بنكي", "فاتورة", "فواتير", "ايصال"],
+        "es": ["pago", "pagos", "pagar", "tarjeta", "transferencia", "factura", "facturas", "facturacion", "recibo"],
+        "fr": ["paiement", "paiements", "payer", "carte", "virement", "facture", "factures", "facturation", "recu"],
+        "tr": ["odeme", "odemeler", "odemek", "kart", "havale", "banka", "fatura", "faturalar", "faturalama", "makbuz"]
+      },
+      "text": {
+        "en": "You can pay by card or by bank transfer. Invoices are issued every month and can be downloaded from the billing page.",
+        "ar": "يمكنك الدفع بالبطاقة أو بالتحويل البنكي. تصدر الفواتير كل شهر ويمكن تنزيلها من صفحة الفواتير.",
+        "es": "Puedes pagar con tarjeta o por transferencia bancaria. Las facturas se emiten cada mes y se pueden descargar desde la página de facturación.",
+        "fr": "Vous pouvez payer par carte ou par virement bancaire. Les factures sont émises chaque mois et téléchargeables depuis la page de facturation.",
+        "tr": "Kartla veya banka havalesiyle ödeme yapabilirsiniz. Faturalar her ay kesilir ve faturalama sayfasından indirilebilir."
+      }
+    },
+    {
+      "id": "mobile",
+      "keywords": {
+        "en": ["mobile", "app", "ios", "android", "phone", "iphone", "application"],
+        "ar": ["جوال", "تطبيق", "ايفون", "اندرويد", "هاتف", "موبايل"],
+        "es": ["movil", "aplicacion", "app", "ios", "android", "telefono", "iphone"],
+        "fr": ["mobile", "application", "appli", "ios", "android", "telephone", "iphone"],
+        "tr": ["mobil", "uygulama", "ios", "android", "telefon", "iphone"]
+      },
+      "text": {
+        "en": "Hosts and managers can use the mobile app on iOS and Android to check their schedule.",
+        "ar": "يمكن للمضيفين والمديرين استخدام تطبيق الجوال على iOS وAndroid لمراجعة جدولهم.",
+        "es": "Los presentadores y gerentes pueden usar la aplicación móvil en iOS y Android para consultar su programación.",
+        "fr": "Les animateurs et les responsables peuvent utiliser l'application mobile sur iOS et Android pour consulter leur planning.",
+        "tr": "Sunucular ve yöneticiler programlarını görmek için iOS ve Android mobil uygulamasını kullanabilir."
+      }
+    },
+    {
+      "id": "onboarding",
+      "keywords": {
+        "en": ["invite", "onboarding", "onboard", "join", "joining", "link", "sign up", "signup", "start", "getting started"],
+        "ar": ["دعوة", "ادعو", "انضمام", "انضم", "رابط", "تسجيل", "بدء"],
+        "es": ["invitar", "invitacion", "unirse", "unir", "enlace", "registro", "registrarse", "empezar", "comenzar"],
+        "fr": ["inviter", "invitation", "rejoindre", "lien", "inscription", "inscrire", "commencer", "demarrer"],
+        "tr": ["davet", "davet etmek", "katilmak", "baglanti", "link", "kayit", "baslamak", "baslangic"]
+      },
+      "text": {
+        "en": "Invite creators with a link. Each creator joins from their phone and appears on your roster after they accept.",
+        "ar": "ادعُ المنشئين برابط. ينضم كل منشئ من هاتفه ويظهر في قائمتك بعد أن يقبل الدعوة.",
+        "es": "Invita a los creadores con un enlace. Cada creador se une desde su teléfono y aparece en tu lista cuando acepta.",
+        "fr": "Invitez les créateurs avec un lien. Chaque créateur rejoint depuis son téléphone et apparaît dans votre liste après avoir accepté.",
+        "tr": "Yayıncıları bir bağlantıyla davet edin. Her yayıncı telefonundan katılır ve kabul ettikten sonra kadronuzda görünür."
+      }
+    },
+    {
+      "id": "cancel_plan",
+      "keywords": {
+        "en": ["cancel", "cancellation", "change plan", "downgrade", "upgrade", "switch", "subscription"],
+        "ar": ["الغاء", "تغيير الخطة", "ترقية", "تخفيض", "اشتراك"],
+        "es": ["cancelar", "cancelacion", "cambiar plan", "mejorar", "bajar", "suscripcion"],
+        "fr": ["annuler", "annulation", "changer offre", "passer", "abonnement", "resilier"],
+        "tr": ["iptal", "iptal etmek", "plan degistirmek", "yukseltmek", "dusurmek", "abonelik"]
+      },
+      "text": {
+        "en": "You can change or cancel your plan from the billing page at any time.",
+        "ar": "يمكنك تغيير خطتك أو إلغاؤها من صفحة الفواتير في أي وقت.",
+        "es": "Puedes cambiar o cancelar tu plan desde la página de facturación en cualquier momento.",
+        "fr": "Vous pouvez changer ou annuler votre offre depuis la page de facturation à tout moment.",
+        "tr": "Planınızı faturalama sayfasından istediğiniz zaman değiştirebilir veya iptal edebilirsiniz."
+      }
+    },
+    {
+      "id": "hours",
+      "keywords": {
+        "en": ["hours", "open", "support", "contact", "human", "person", "team", "email", "business days", "reply"],
+        "ar": ["ساعات", "دوام", "دعم", "تواصل", "شخص", "فريق", "بريد", "ايام العمل", "رد"],
+        "es": ["horario", "horarios", "abierto", "soporte", "contacto", "persona", "equipo", "correo", "dias laborables", "responder"],
+        "fr": ["horaires", "heures", "ouvert", "assistance", "contact", "personne", "equipe", "email", "jours ouvres", "repondre"],
+        "tr": ["saatler", "calisma saatleri", "acik", "destek", "iletisim", "kisi", "ekip", "eposta", "is gunleri", "yanit"]
+      },
+      "text": {
+        "en": "Our team answers messages on business days. Outside those hours, leave your question here and a teammate will reply.",
+        "ar": "يرد فريقنا على الرسائل في أيام العمل. خارج هذه الساعات، اترك سؤالك هنا وسيرد عليك أحد زملائنا.",
+        "es": "Nuestro equipo responde mensajes los días laborables. Fuera de ese horario, deja tu pregunta aquí y una persona del equipo te responderá.",
+        "fr": "Notre équipe répond aux messages les jours ouvrés. En dehors de ces horaires, laissez votre question ici et un collègue vous répondra.",
+        "tr": "Ekibimiz mesajlara iş günlerinde yanıt verir. Bu saatlerin dışında sorunuzu buraya bırakın, bir ekip arkadaşımız yanıtlayacaktır."
+      }
+    }
+  ]
+}

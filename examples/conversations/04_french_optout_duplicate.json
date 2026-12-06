@@ -1,0 +1,11 @@
+{
+  "title": "French: a duplicate delivery, then STOP",
+  "phone": "+1 555 0100 104",
+  "messages": [
+    {"id": "fr-1", "text": "Bonjour"},
+    {"id": "fr-2", "text": "Comment puis-je ajouter des créateurs ?"},
+    {"id": "fr-2", "text": "Comment puis-je ajouter des créateurs ?", "delay": 2},
+    {"id": "fr-3", "text": "STOP"},
+    {"id": "fr-4", "text": "Bonjour encore"}
+  ]
+}
