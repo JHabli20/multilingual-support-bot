@@ -280,8 +280,7 @@ tests/                   pytest suite
 - Webhook signature verification and rate limiting at the edge.
 - Encryption and a retention policy for stored phone numbers and message text, plus a deletion path for opted-out customers.
 - Provider-specific adapters for the messaging API, including delivery receipts and template-message rules for chats outside the support window.
-- Evaluation sets per language with expected outcomes, run on every change to the knowledge base or the rules. The [chatbot-quality-gate](https://github.com/JHabli20/chatbot-quality-gate) is built for that.
-- Embedding or hybrid retrieval if the knowledge base grows beyond a few dozen cards.
+- Evaluation sets per language with expected outcomes, run on every change to the knowledge base or the rules.- Embedding or hybrid retrieval if the knowledge base grows beyond a few dozen cards.
 - Structured logging and metrics for handoff rate, opt-outs, model errors and grounding failures, with alerts when the sink fails.
 - A review queue where a person can see handoffs, edit cards and approve new wording.
 
