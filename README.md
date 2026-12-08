@@ -1,16 +1,37 @@
-# multilingual-chatbot-starter
+<p align="center">
+  <img src="assets/banner.svg" alt="multilingual-chatbot-starter" width="100%">
+</p>
 
-A small chatbot core that answers customer messages in the customer's own language, using only facts from a short knowledge base. It runs fully offline with no dependencies beyond the standard library, and it can call an HTTP language model when you want fluent wording.
+<p align="center">
+  <a href="https://github.com/JHabli20/multilingual-chatbot-starter/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/JHabli20/multilingual-chatbot-starter/tests.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/core%20dependencies-none-3FB950?style=flat-square" alt="No core dependencies">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-58A6FF?style=flat-square" alt="MIT license"></a>
+</p>
 
-It is a teaching and starter project. The company in the demo, "Acme Streaming Agency Tools", is fictional, and so is every phone number.
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#the-rules">The rules</a> ·
+  <a href="#demo-run">Demo run</a> ·
+  <a href="#extending-it">Extending it</a>
+</p>
+
+A small chatbot core that answers customer messages in the customer's own language, using only facts from a short knowledge base. When it is not sure, it hands the chat to a person instead of guessing. It runs fully offline with the standard library, and it can call an HTTP language model when you want more fluent wording.
+
+The company in the demo, "Acme Streaming Agency Tools", is fictional, and so is every phone number.
+
+<p align="center">
+  <img src="assets/demo.svg" alt="Terminal: replayed conversations in English, Arabic and Spanish" width="100%">
+</p>
 
 What is inside:
 
-- Language detection by script and common words: English, Arabic, Spanish, French, Turkish.
+- Language detection by script and common words for English, Arabic, Spanish, French and Turkish.
 - BM25 keyword retrieval written from scratch over knowledge cards, with a light stemmer per language.
 - A `Model` interface with a deterministic offline `TemplateModel` and a pluggable `HTTPModel` (OpenAI-compatible or Anthropic-style, configured by environment variables).
-- Conversation memory per phone number with a reply budget.
-- A rules engine: hot-lead flag, human handoff, no invented features, opt-out words, media-only replies, and a duplicate-reply guard.
+- Conversation memory per phone number, with a reply budget.
+- A rules engine: hot-lead flag, human handoff, no invented features, opt-out words, media-only replies and a duplicate-reply guard.
 - Pluggable notifiers: stdout, file, webhook and an ntfy-style HTTP sink.
 - A small webhook demo that replays WhatsApp-style conversations from JSON files.
 
@@ -18,10 +39,10 @@ What is inside:
 
 ```mermaid
 flowchart TD
-    W[Inbound message<br/>id, phone, text, media] --> G{Duplicate guard<br/>same id or same text in window}
+    W["Inbound message<br/>id, phone, text, media"] --> G{"Duplicate guard<br/>same id or same text in window"}
     G -- duplicate --> X[No send]
-    G -- new --> M[Conversation memory<br/>per phone number]
-    M --> L[Language detection<br/>script + common words]
+    G -- new --> M["Conversation memory<br/>per phone number"]
+    M --> L["Language detection<br/>script + common words"]
     L --> O{Opt-out word?}
     O -- yes --> C[Close chat, confirm once]
     O -- no --> ME{Media only?}
@@ -29,28 +50,35 @@ flowchart TD
     ME -- no --> B{Reply budget left?}
     B -- no --> BH[Hand off, then stay quiet]
     B -- yes --> H[Hot-lead scoring]
-    H -- hot --> N[(Notifier<br/>stdout, file, webhook, ntfy)]
+    H -- hot --> N[("Notifier<br/>stdout, file, webhook, ntfy")]
     H --> T{Technical or status question?}
     T -- yes --> HO[Standard handoff + flag]
-    T -- no --> R[BM25 retrieval over knowledge cards]
-    R --> F{Top card strong enough<br/>and every feature term known?}
+    T -- no --> R["BM25 retrieval over knowledge cards"]
+    R --> F{"Top card strong enough<br/>and every feature term known?"}
     F -- no --> HO
-    F -- yes --> MO[Model<br/>TemplateModel or HTTPModel]
-    MO --> GR{Grounding check<br/>numbers and links come from cards}
+    F -- yes --> MO["Model<br/>TemplateModel or HTTPModel"]
+    MO --> GR{"Grounding check<br/>numbers and links come from cards"}
     GR -- fails --> TM[Fall back to card text]
     GR -- passes --> S[Reply, one send]
     TM --> S
     HO -.-> N
+
+    classDef stop fill:#FEE2E2,stroke:#EF4444,color:#0B1220
+    classDef ok fill:#DCFCE7,stroke:#22C55E,color:#0B1220
+    classDef human fill:#FEF3C7,stroke:#D97706,color:#0B1220
+    class X,C,BH stop
+    class S,TM ok
+    class HO,N human
 ```
 
-The order matters. Opt-out is checked before everything else so it always works, even when the reply budget is used up. A reply is only ever composed from knowledge cards, and a model's wording is accepted only if it adds no number, link or email that is not in those cards.
+The order matters. Opt-out is checked before everything else, so it always works, even when the reply budget is used up. A reply is only ever composed from knowledge cards, and a model's wording is accepted only if it adds no number, link or email that is not in those cards.
 
 ## Quick start
 
-Python 3.11 or newer. Nothing to install for the core except pytest for the tests.
+Python 3.11 or newer. The core has no dependencies. Only pytest is needed for the tests.
 
 ```bash
-git clone <this repository>
+git clone https://github.com/JHabli20/multilingual-chatbot-starter.git
 cd multilingual-chatbot-starter
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
@@ -112,6 +140,9 @@ The model receives the question, the matching cards and the last few turns. Its 
 ## Demo run
 
 This is the real output of `python -m chatbot_starter.demo` on the included example conversations. The clock is fixed, so the output is the same on every run.
+
+<details>
+<summary>Show the full transcript (English, Arabic, Spanish, French and Turkish)</summary>
 
 ```text
 === English: pricing questions, then a hot lead (+1 555 0100 101) ===
@@ -199,6 +230,8 @@ hot leads flagged:   1
 chats handed off:    3
 ```
 
+</details>
+
 Test run from the same checkout (core only, without the optional FastAPI extra installed):
 
 ```text
@@ -230,15 +263,15 @@ examples/conversations/  five replayable conversations
 tests/                   pytest suite
 ```
 
-## Extension points
+## Extending it
 
-- **Knowledge base**: add cards to `data/acme_cards.json` or pass your own `KnowledgeBase.from_json(path)`. Each card needs English text, which is the fallback, plus text and keywords in any other languages you support.
-- **Languages**: add stopwords, common words, stemmer rules and message templates for a new language, then add its text to the cards.
-- **Model**: implement `generate(request) -> str` and pass it as `Bot(model=...)`. `HTTPModel` takes a `transport` callable, so you can plug in your own client, retries or a proxy.
-- **Notifier**: anything with `notify(notification)` works. `MultiNotifier` fans out to several sinks and survives a broken one.
-- **Sender**: pass an object with `send(phone, text)` to deliver replies through your messaging provider.
-- **Rules**: every rule is a plain function in `rules.py` over normalised text, so each one can be changed and tested on its own.
-- **Storage**: `ConversationStore` keeps conversations in memory and can write one JSON file. Replace it with your own store that offers the same `get`, `peek` and `save`.
+- **Knowledge base.** Add cards to `data/acme_cards.json` or pass your own `KnowledgeBase.from_json(path)`. Each card needs English text, which is the fallback, plus text and keywords in any other languages you support.
+- **Languages.** Add stopwords, common words, stemmer rules and message templates for the new language, then add its text to the cards.
+- **Model.** Implement `generate(request) -> str` and pass it as `Bot(model=...)`. `HTTPModel` takes a `transport` callable, so you can plug in your own client, retries or a proxy.
+- **Notifier.** Anything with `notify(notification)` works. `MultiNotifier` fans out to several sinks and survives a broken one.
+- **Sender.** Pass an object with `send(phone, text)` to deliver replies through your messaging provider.
+- **Rules.** Every rule is a plain function in `rules.py` over normalised text, so each one can be changed and tested on its own.
+- **Storage.** `ConversationStore` keeps conversations in memory and can write one JSON file. Replace it with your own store that offers the same `get`, `peek` and `save`.
 
 ## What I would add for production
 
@@ -247,11 +280,11 @@ tests/                   pytest suite
 - Webhook signature verification and rate limiting at the edge.
 - Encryption and a retention policy for stored phone numbers and message text, plus a deletion path for opted-out customers.
 - Provider-specific adapters for the messaging API, including delivery receipts and template-message rules for chats outside the support window.
-- Evaluation sets per language with expected outcomes, run on every change to the knowledge base or the rules.
+- Evaluation sets per language with expected outcomes, run on every change to the knowledge base or the rules. The [llm-judge-eval-harness](https://github.com/JHabli20/llm-judge-eval-harness) is built for that.
 - Embedding or hybrid retrieval if the knowledge base grows beyond a few dozen cards.
-- Structured logging and metrics for handoff rate, opt-outs, model errors and grounding failures, with alerts on the sink failing.
+- Structured logging and metrics for handoff rate, opt-outs, model errors and grounding failures, with alerts when the sink fails.
 - A review queue where a person can see handoffs, edit cards and approve new wording.
 
-## License
-
-MIT. See `LICENSE`.
+<p align="center">
+  <sub>MIT licensed · Built by <a href="https://www.linkedin.com/in/jad-habli/">Jad Habli</a> · <a href="https://github.com/JHabli20">More work</a></sub>
+</p>
