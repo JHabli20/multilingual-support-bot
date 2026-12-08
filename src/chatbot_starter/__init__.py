@@ -1,4 +1,4 @@
-"""multilingual-chatbot-starter: a small, dependency-free multilingual chatbot core."""
+"""multilingual-support-bot: a small, dependency-free multilingual chatbot core."""
 
 from .bot import Bot, Inbound, Outcome
 from .knowledge import KnowledgeBase

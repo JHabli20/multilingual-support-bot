@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="multilingual-chatbot-starter" width="100%">
+  <img src="assets/banner.svg" alt="multilingual-support-bot" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/JHabli20/multilingual-chatbot-starter/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/JHabli20/multilingual-chatbot-starter/tests.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
+  <a href="https://github.com/JHabli20/multilingual-support-bot/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/JHabli20/multilingual-support-bot/tests.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/core%20dependencies-none-3FB950?style=flat-square" alt="No core dependencies">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-58A6FF?style=flat-square" alt="MIT license"></a>
@@ -78,8 +78,8 @@ The order matters. Opt-out is checked before everything else, so it always works
 Python 3.11 or newer. The core has no dependencies. Only pytest is needed for the tests.
 
 ```bash
-git clone https://github.com/JHabli20/multilingual-chatbot-starter.git
-cd multilingual-chatbot-starter
+git clone https://github.com/JHabli20/multilingual-support-bot.git
+cd multilingual-support-bot
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
@@ -280,7 +280,7 @@ tests/                   pytest suite
 - Webhook signature verification and rate limiting at the edge.
 - Encryption and a retention policy for stored phone numbers and message text, plus a deletion path for opted-out customers.
 - Provider-specific adapters for the messaging API, including delivery receipts and template-message rules for chats outside the support window.
-- Evaluation sets per language with expected outcomes, run on every change to the knowledge base or the rules. The [llm-judge-eval-harness](https://github.com/JHabli20/llm-judge-eval-harness) is built for that.
+- Evaluation sets per language with expected outcomes, run on every change to the knowledge base or the rules. The [chatbot-quality-gate](https://github.com/JHabli20/chatbot-quality-gate) is built for that.
 - Embedding or hybrid retrieval if the knowledge base grows beyond a few dozen cards.
 - Structured logging and metrics for handoff rate, opt-outs, model errors and grounding failures, with alerts when the sink fails.
 - A review queue where a person can see handoffs, edit cards and approve new wording.

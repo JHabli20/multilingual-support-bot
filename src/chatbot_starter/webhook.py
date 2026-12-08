@@ -31,7 +31,7 @@ def create_app(bot: Bot):  # pragma: no cover - needs the optional extra
     except ImportError as exc:
         raise RuntimeError("install the extra first: pip install '.[webhook]'") from exc
 
-    app = FastAPI(title="multilingual-chatbot-starter")
+    app = FastAPI(title="multilingual-support-bot")
 
     @app.post("/webhook")
     def webhook(payload: dict):
